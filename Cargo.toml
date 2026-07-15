@@ -1,0 +1,6 @@
+[package]
+name = "rust-payments-cli-8510"
+version = "0.1.2"
+edition = "2021"
+
+[dependencies]
